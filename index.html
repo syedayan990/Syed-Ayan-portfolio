@@ -1,0 +1,1230 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Syed Ayan Husain | Java Backend Engineer</title>
+    <meta name="description" content="Syed Ayan Husain is a final-year engineering student at JIIT Noida who builds backend systems, distributed services and secure AI developer tools with Java and Spring Boot." />
+    <meta name="theme-color" content="#050816" />
+    <meta name="author" content="Syed Ayan Husain" />
+
+    <link rel="icon" href="./favicon/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./favicon/apple-touch-icon.png" />
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <!-- Loaded in the head so the "js" class is set before the first paint.
+         If either file fails, the page still shows all content. -->
+    <script src="./js/data.js"></script>
+    <script src="./js/main.js"></script>
+  </head>
+
+  <body>
+    <a href="#main" class="btn btn-solid skip-link">Skip to content</a>
+
+    <!-- ============ Animated background ============ -->
+    <div class="backdrop" aria-hidden="true">
+      <div class="backdrop__glow"></div>
+      <div class="backdrop__grid-mask">
+        <div class="backdrop__grid"></div>
+      </div>
+      <canvas class="backdrop__canvas"></canvas>
+    </div>
+
+    <!-- ============ Header and navigation ============ -->
+    <header class="site-header">
+      <nav class="nav shell" aria-label="Main">
+        <a href="#home" class="nav__brand">Syed Ayan Husain</a>
+
+        <ul class="nav__links">
+          <li><a href="#about" class="nav__link">About</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#skills" class="nav__link">Skills</a></li>
+          <li><a href="#experience" class="nav__link">Experience</a></li>
+          <li><a href="#education" class="nav__link">Education</a></li>
+          <li><a href="#achievements" class="nav__link">Achievements</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+
+        <div class="nav__actions">
+          <a class="btn btn-glass nav__resume" href="./resume/Syed-Ayan-Husain-Resume.pdf" download="Syed-Ayan-Husain-Resume.pdf">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 15V3" />
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <path d="m7 10 5 5 5-5" />
+            </svg>
+            Resume
+          </a>
+          <button type="button" class="btn btn-quiet menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu">
+            <!-- Menu icon -->
+            <svg class="menu-toggle__open" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 5h16" />
+              <path d="M4 12h16" />
+              <path d="M4 19h16" />
+            </svg>
+            <!-- Close icon -->
+            <svg class="menu-toggle__close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 6 6 18" />
+              <path d="m6 6 12 12" />
+            </svg>
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile menu (opened by the menu button) -->
+      <div id="mobile-menu" class="mobile-menu shell" hidden>
+        <ul>
+          <li><a href="#about" class="mobile-menu__link">About</a></li>
+          <li><a href="#projects" class="mobile-menu__link">Projects</a></li>
+          <li><a href="#skills" class="mobile-menu__link">Skills</a></li>
+          <li><a href="#experience" class="mobile-menu__link">Experience</a></li>
+          <li><a href="#education" class="mobile-menu__link">Education</a></li>
+          <li><a href="#achievements" class="mobile-menu__link">Achievements</a></li>
+          <li><a href="#contact" class="mobile-menu__link">Contact</a></li>
+        </ul>
+        <a class="btn btn-solid mobile-menu__resume" href="./resume/Syed-Ayan-Husain-Resume.pdf" download="Syed-Ayan-Husain-Resume.pdf">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 15V3" />
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+            <path d="m7 10 5 5 5-5" />
+          </svg>
+          Download Resume
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ============ Hero ============ -->
+      <section id="home" class="hero shell">
+        <div class="hero__content">
+          <p class="hero__name rise">Syed Ayan Husain</p>
+          <p class="hero__role rise rise--1">Java Backend Engineer | Distributed Systems | AI Agents</p>
+          <h1 class="hero__title">Engineering Scalable Systems. Building Intelligent Applications.</h1>
+          <p class="hero__intro rise rise--2">I build reliable backend infrastructure, distributed systems and secure AI-powered developer tools using Java, Spring Boot and modern AI technologies.</p>
+
+          <div class="hero__cta rise rise--3">
+            <a class="btn btn-solid" href="#projects">
+              Explore My Work
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14" />
+                <path d="m19 12-7 7-7-7" />
+              </svg>
+            </a>
+            <a class="btn btn-glass" href="./resume/Syed-Ayan-Husain-Resume.pdf" download="Syed-Ayan-Husain-Resume.pdf">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 15V3" />
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <path d="m7 10 5 5 5-5" />
+              </svg>
+              Download Resume
+            </a>
+          </div>
+
+          <div class="hero__social rise rise--4">
+            <a class="btn btn-quiet" href="https://github.com/syedayan990" target="_blank" rel="noreferrer">
+              <svg width="19" height="19" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+              </svg>
+              GitHub
+            </a>
+            <a class="btn btn-quiet" href="https://www.linkedin.com/in/syed-ayan-husain-00a2443a4/" target="_blank" rel="noreferrer">
+              <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="1.5" y="1.5" width="21" height="21" rx="3" fill="currentColor" />
+                <g fill="#0a1128">
+                  <circle cx="7" cy="7.2" r="1.7" />
+                  <rect x="5.6" y="10" width="2.8" height="8.6" />
+                  <path d="M10.4 10h2.7v1.2c.5-.8 1.5-1.4 2.7-1.4 2.3 0 3.1 1.5 3.1 3.8v5h-2.8v-4.5c0-1.2-.3-2-1.3-2-1.1 0-1.6.8-1.6 2v4.5h-2.8V10Z" />
+                </g>
+              </svg>
+              LinkedIn
+            </a>
+            <a class="btn btn-quiet" href="#contact">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+              </svg>
+              Contact Me
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="portrait">
+            <svg class="portrait__orbit" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+              <g class="orbit">
+                <circle cx="200" cy="200" r="182" stroke="#8f9dff" stroke-opacity=".28" stroke-dasharray="2 9" />
+                <circle cx="382" cy="200" r="4" fill="#48d7f2" />
+                <circle cx="109" cy="42.4" r="3" fill="#8f7bff" />
+              </g>
+              <g class="orbit-back">
+                <path d="M200 27a173 173 0 0 1 173 173" stroke="#48d7f2" stroke-opacity=".55" stroke-width="1.5" />
+                <path d="M200 373A173 173 0 0 1 27 200" stroke="#8f7bff" stroke-opacity=".6" stroke-width="1.5" />
+              </g>
+            </svg>
+
+            <div class="portrait__frame">
+              <img
+                class="portrait__img"
+                src="./images/syed-ayan-husain-880.webp"
+                srcset="./images/syed-ayan-husain-480.webp 480w, ./images/syed-ayan-husain-880.webp 880w"
+                sizes="(min-width: 1024px) 27rem, 18rem"
+                width="880"
+                height="880"
+                alt="Portrait of Syed Ayan Husain in a blue shirt and striped tie, standing outdoors with his arms folded"
+                fetchpriority="high"
+              />
+            </div>
+
+            <div class="stat-badge stat-badge--sync">
+              <strong>170 ms</strong>
+              <span>route sync</span>
+            </div>
+            <div class="stat-badge stat-badge--attacks">
+              <strong>29/30</strong>
+              <span>attacks stopped</span>
+            </div>
+            <div class="stat-badge stat-badge--tests">
+              <strong>254</strong>
+              <span>tests passing</span>
+            </div>
+          </div>
+
+          <p class="hero__tagline">Backend Engineering | Distributed Systems | AI Agents</p>
+        </div>
+      </section>
+
+      <!-- ============ About ============ -->
+      <section id="about" class="section shell" aria-labelledby="about-title">
+        <div class="section__header" data-reveal>
+          <h2 id="about-title" class="section__title">About me</h2>
+        </div>
+
+        <div class="about__grid">
+          <div data-reveal>
+            <p class="about__lead">I am a final-year engineering student at JIIT Noida, and I like the part of software that has to keep working when something else breaks.</p>
+            <p class="about__text">Most of my time goes into backend systems in Java and Spring Boot: microservices that talk over Kafka, rate limits that hold across machines, and APIs that behave when a client retries.</p>
+            <p class="about__text">Lately I have been bringing the same care to AI. An agent that can read a pull request can also be tricked by one, so I build the permissions, approvals and audit trail around the model.</p>
+          </div>
+
+          <div class="glass about__card" data-reveal data-reveal-delay="0.1">
+            <h3 class="card-title">Work I am looking for</h3>
+            <ul class="about__roles">
+              <li>Java Backend Engineering</li>
+              <li>AI Backend Engineering</li>
+              <li>Distributed Systems</li>
+              <li>Forward Deployed Engineering</li>
+            </ul>
+            <p class="about__meta">Based in Noida, India. I speak English and Hindi.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Featured projects ============ -->
+      <section id="projects" class="section shell" aria-labelledby="projects-title">
+        <div class="section__header" data-reveal>
+          <h2 id="projects-title" class="section__title">Featured projects</h2>
+          <p class="section__intro">Two systems I designed, built and then tried hard to break.</p>
+        </div>
+
+        <div class="projects__list">
+          <!-- ---------- Project: FluxGateShield ---------- -->
+          <article id="fluxgateshield" class="project glass lit-edge" aria-labelledby="fluxgateshield-title">
+            <div class="project__intro" data-reveal>
+              <div>
+                <h3 id="fluxgateshield-title" class="project__title">FluxGateShield</h3>
+                <p class="project__category">Multi-tenant API gateway (microservices)</p>
+                <p class="project__description">An API gateway built from scratch as three Spring Boot microservices. Companies register their APIs as routes; the gateway checks every caller, applies each route's policies and forwards the request.</p>
+                <div class="project__links">
+                  <a class="btn btn-solid" href="https://github.com/syedayan990/FluxGateShield" target="_blank" rel="noreferrer" aria-label="FluxGateShield source code on GitHub">
+                    <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                      <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+                    </svg>
+                    Source Code
+                  </a>
+                  <span class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Live demo coming soon</span>
+                </div>
+              </div>
+              <div>
+                <h4 class="subheading">Built with</h4>
+                <ul class="chip-list">
+                  <li class="chip">Java</li>
+                  <li class="chip">Spring Boot</li>
+                  <li class="chip">Apache Kafka</li>
+                  <li class="chip">Redis</li>
+                  <li class="chip">MySQL</li>
+                  <li class="chip">MongoDB</li>
+                  <li class="chip">Docker</li>
+                  <li class="chip">NGINX</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="project__problem" data-reveal>
+              <div>
+                <h4 class="block-title">The problem</h4>
+                <p>When a gateway runs on more than one machine, each copy keeps its own idea of the routes and the limits. A route change could take up to 60 seconds to reach every copy, a limit of 5 could become 10, and a retried payment could run twice.</p>
+              </div>
+              <div>
+                <h4 class="block-title">The solution</h4>
+                <p>Split the control plane from the data plane. The management service saves a change in MySQL, then announces it on Kafka, and every gateway reloads its in-memory routes. Limits and idempotency records live in Redis, so all gateways share one count and one memory of past requests.</p>
+              </div>
+            </div>
+
+            <!-- Architecture diagram: wide version (tablet and up) and tall version (phones) -->
+            <div class="architecture" data-reveal>
+              <h4 class="block-title">Architecture</h4>
+              <p class="architecture__caption">Requests travel left to right. Route changes and analytics move separately, over Kafka.</p>
+
+              <svg class="diagram diagram--wide" viewBox="0 0 1060 430" role="img" aria-label="FluxGateShield architecture: clients reach two smart gateways through NGINX, the gateways forward to tenant backends and share Redis; the management service stores routes in MySQL and announces changes on Kafka; request events flow through Kafka to analytics and MongoDB">
+                <defs>
+                  <marker id="fluxgateshield-wide" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0.8 7 4 0 7.2Z" fill="#a9b6de" />
+                  </marker>
+                </defs>
+                <!-- Arrows -->
+                <path class="flow" d="M130 215H174" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path class="flow" d="M300 208 364 182" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path class="flow" d="M300 222 364 248" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path class="flow" d="M550 180C700 180 760 208 884 211" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path class="flow" d="M550 250C700 250 760 222 884 219" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path class="flow" d="M640 49H556" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path class="flow" d="M460 78V144" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path d="M820 49H884" fill="none" stroke="#6f7dab" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path d="M390 280 270 346" fill="none" stroke="#6f7dab" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path class="flow" d="M460 280V346" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path class="flow" d="M550 381H634" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <path d="M820 381H884" fill="none" stroke="#6f7dab" stroke-width="1.6" marker-end="url(#fluxgateshield-wide)" />
+                <!-- Boxes -->
+                <g>
+                  <rect x="10" y="186" width="120" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="70" y="220" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">API client</text>
+                </g>
+                <g>
+                  <rect x="180" y="186" width="120" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="240" y="211" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">NGINX</text>
+                  <text x="240" y="230" text-anchor="middle" fill="#a9b6d8" font-size="12.5">load balancer</text>
+                </g>
+                <g>
+                  <rect x="370" y="150" width="180" height="58" rx="12" fill="#10193a" stroke="#48d7f2" stroke-width="1.4" />
+                  <text x="460" y="175" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Smart gateway 1</text>
+                  <text x="460" y="194" text-anchor="middle" fill="#a9b6d8" font-size="12.5">routes in memory</text>
+                </g>
+                <g>
+                  <rect x="370" y="222" width="180" height="58" rx="12" fill="#10193a" stroke="#48d7f2" stroke-width="1.4" />
+                  <text x="460" y="247" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Smart gateway 2</text>
+                  <text x="460" y="266" text-anchor="middle" fill="#a9b6d8" font-size="12.5">routes in memory</text>
+                </g>
+                <g>
+                  <rect x="890" y="186" width="160" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="970" y="211" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Tenant backend</text>
+                  <text x="970" y="230" text-anchor="middle" fill="#a9b6d8" font-size="12.5">SSRF-guarded</text>
+                </g>
+                <g>
+                  <rect x="370" y="20" width="180" height="58" rx="12" fill="#10193a" stroke="#8f7bff" stroke-width="1.4" />
+                  <text x="460" y="45" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Kafka</text>
+                  <text x="460" y="64" text-anchor="middle" fill="#a9b6d8" font-size="12.5">route changes</text>
+                </g>
+                <g>
+                  <rect x="640" y="20" width="180" height="58" rx="12" fill="#10193a" stroke="#4d7dff" stroke-width="1.4" />
+                  <text x="730" y="45" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Management</text>
+                  <text x="730" y="64" text-anchor="middle" fill="#a9b6d8" font-size="12.5">control plane</text>
+                </g>
+                <g>
+                  <rect x="890" y="20" width="160" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="970" y="45" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">MySQL</text>
+                  <text x="970" y="64" text-anchor="middle" fill="#a9b6d8" font-size="12.5">routes, tenants, audit</text>
+                </g>
+                <g>
+                  <rect x="130" y="352" width="190" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="225" y="377" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Redis</text>
+                  <text x="225" y="396" text-anchor="middle" fill="#a9b6d8" font-size="12.5">shared limits, idempotency</text>
+                </g>
+                <g>
+                  <rect x="370" y="352" width="180" height="58" rx="12" fill="#10193a" stroke="#8f7bff" stroke-width="1.4" />
+                  <text x="460" y="377" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Kafka topic</text>
+                  <text x="460" y="396" text-anchor="middle" fill="#a9b6d8" font-size="12.5">traffic events</text>
+                </g>
+                <g>
+                  <rect x="640" y="352" width="180" height="58" rx="12" fill="#10193a" stroke="#4d7dff" stroke-width="1.4" />
+                  <text x="730" y="377" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Analytics</text>
+                  <text x="730" y="396" text-anchor="middle" fill="#a9b6d8" font-size="12.5">retry, then dead letter</text>
+                </g>
+                <g>
+                  <rect x="890" y="352" width="160" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="970" y="377" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">MongoDB</text>
+                  <text x="970" y="396" text-anchor="middle" fill="#a9b6d8" font-size="12.5">logs and metrics</text>
+                </g>
+                <!-- Labels -->
+                <text x="472" y="116" text-anchor="start" fill="#b4bedb" font-size="12.5">about 170 ms</text>
+                <text x="472" y="318" text-anchor="start" fill="#b4bedb" font-size="12.5">one event per request</text>
+              </svg>
+
+              <svg class="diagram diagram--tall" viewBox="0 0 360 700" role="img" aria-label="FluxGateShield architecture: clients reach two smart gateways through NGINX, the gateways forward to tenant backends and share Redis; the management service stores routes in MySQL and announces changes on Kafka; request events flow through Kafka to analytics and MongoDB">
+                <defs>
+                  <marker id="fluxgateshield-tall" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0.8 7 4 0 7.2Z" fill="#a9b6de" />
+                  </marker>
+                </defs>
+                <!-- Arrows -->
+                <path d="M160 39H194" fill="none" stroke="#6f7dab" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path class="flow" d="M85 68V106" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path class="flow" d="M85 170V220" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path class="flow" d="M240 170 150 220" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path class="flow" d="M275 170V220" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path d="M85 284V330" fill="none" stroke="#6f7dab" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path d="M235 284 150 330" fill="none" stroke="#6f7dab" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path class="flow" d="M275 284V330" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path class="flow" d="M160 262C180 290 180 380 180 434" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path class="flow" d="M180 498V530" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <path d="M180 594V626" fill="none" stroke="#6f7dab" stroke-width="1.6" marker-end="url(#fluxgateshield-tall)" />
+                <!-- Boxes -->
+                <g>
+                  <rect x="10" y="10" width="150" height="58" rx="12" fill="#10193a" stroke="#4d7dff" stroke-width="1.4" />
+                  <text x="85" y="35" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Management</text>
+                  <text x="85" y="54" text-anchor="middle" fill="#a9b6d8" font-size="12.5">control plane</text>
+                </g>
+                <g>
+                  <rect x="200" y="10" width="150" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="275" y="35" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">MySQL</text>
+                  <text x="275" y="54" text-anchor="middle" fill="#a9b6d8" font-size="12.5">routes, tenants</text>
+                </g>
+                <g>
+                  <rect x="10" y="112" width="150" height="58" rx="12" fill="#10193a" stroke="#8f7bff" stroke-width="1.4" />
+                  <text x="85" y="137" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Kafka</text>
+                  <text x="85" y="156" text-anchor="middle" fill="#a9b6d8" font-size="12.5">route changes</text>
+                </g>
+                <g>
+                  <rect x="200" y="112" width="150" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="275" y="137" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">NGINX</text>
+                  <text x="275" y="156" text-anchor="middle" fill="#a9b6d8" font-size="12.5">load balancer</text>
+                </g>
+                <g>
+                  <rect x="10" y="226" width="150" height="58" rx="12" fill="#10193a" stroke="#48d7f2" stroke-width="1.4" />
+                  <text x="85" y="251" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Gateway 1</text>
+                  <text x="85" y="270" text-anchor="middle" fill="#a9b6d8" font-size="12.5">routes in memory</text>
+                </g>
+                <g>
+                  <rect x="200" y="226" width="150" height="58" rx="12" fill="#10193a" stroke="#48d7f2" stroke-width="1.4" />
+                  <text x="275" y="251" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Gateway 2</text>
+                  <text x="275" y="270" text-anchor="middle" fill="#a9b6d8" font-size="12.5">routes in memory</text>
+                </g>
+                <g>
+                  <rect x="10" y="336" width="150" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="85" y="361" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Redis</text>
+                  <text x="85" y="380" text-anchor="middle" fill="#a9b6d8" font-size="12.5">limits, idempotency</text>
+                </g>
+                <g>
+                  <rect x="200" y="336" width="150" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="275" y="361" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Tenant backend</text>
+                  <text x="275" y="380" text-anchor="middle" fill="#a9b6d8" font-size="12.5">SSRF-guarded</text>
+                </g>
+                <g>
+                  <rect x="90" y="440" width="180" height="58" rx="12" fill="#10193a" stroke="#8f7bff" stroke-width="1.4" />
+                  <text x="180" y="465" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Kafka topic</text>
+                  <text x="180" y="484" text-anchor="middle" fill="#a9b6d8" font-size="12.5">traffic events</text>
+                </g>
+                <g>
+                  <rect x="90" y="536" width="180" height="58" rx="12" fill="#10193a" stroke="#4d7dff" stroke-width="1.4" />
+                  <text x="180" y="561" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Analytics</text>
+                  <text x="180" y="580" text-anchor="middle" fill="#a9b6d8" font-size="12.5">retry, then dead letter</text>
+                </g>
+                <g>
+                  <rect x="90" y="632" width="180" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="180" y="657" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">MongoDB</text>
+                  <text x="180" y="676" text-anchor="middle" fill="#a9b6d8" font-size="12.5">logs and metrics</text>
+                </g>
+                <!-- Labels -->
+                <text x="10" y="200" text-anchor="start" fill="#b4bedb" font-size="12.5">170 ms</text>
+              </svg>
+            </div>
+
+            <!-- Request simulator (behaviour in js/main.js, scenarios in js/data.js) -->
+            <div class="simulator-wrap" data-reveal>
+              <div class="simulator">
+                <div class="simulator__controls">
+                  <h4 class="block-title">Send a request through the gateway</h4>
+                  <p class="simulator__hint">Pick a situation and watch which check answers it.</p>
+
+                  <div class="simulator__options">
+                    <button type="button" class="scenario-btn" data-scenario="0" aria-pressed="true">A normal payment</button>
+                    <button type="button" class="scenario-btn" data-scenario="1" aria-pressed="false">The client retries it</button>
+                    <button type="button" class="scenario-btn" data-scenario="2" aria-pressed="false">Same key, new amount</button>
+                    <button type="button" class="scenario-btn" data-scenario="3" aria-pressed="false">Too many calls</button>
+                    <button type="button" class="scenario-btn" data-scenario="4" aria-pressed="false">Redis goes down</button>
+                    <button type="button" class="scenario-btn" data-scenario="5" aria-pressed="false">Route to an internal host</button>
+                  </div>
+
+                  <div class="console">
+<pre class="console__request">POST /acme/orders
+Idempotency-Key: pay-123</pre>
+                    <div class="console__result" aria-live="polite">
+                      <p class="console__status">200 OK</p>
+                      <p class="console__note">Every check passes, the backend answers, and the answer is saved under pay-123.</p>
+                    </div>
+                    <button type="button" class="btn btn-quiet console__replay">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+                      </svg>
+                      Send again
+                    </button>
+                  </div>
+
+                  <p class="fine-print">A simulation of the real check order from the project, not a live call.</p>
+                </div>
+
+                <ol class="pipeline">
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">Match the route</span></li>
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">IP filter and CORS</span></li>
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">HTTP method allowed</span></li>
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">API key or JWT</span></li>
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">Rate limit and quota</span></li>
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">Firewall rules</span></li>
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">Response cache</span></li>
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">Idempotency key</span></li>
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">Bulkhead, circuit breaker</span></li>
+                  <li class="pipeline__step is-passed"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">SSRF guard</span></li>
+                  <li class="pipeline__step is-answer"><span class="pipeline__icon" aria-hidden="true"><svg class="icon-check" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></svg></span><span class="pipeline__label">Forward to backend</span><span class="pipeline__note pipeline__note--answer">answers here</span></li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="project__features">
+              <div data-reveal>
+                <h4 class="block-title">Reliability and security</h4>
+              </div>
+              <div class="feature-grid">
+                <div class="feature" data-reveal>
+                  <h5>One limit across all gateways</h5>
+                  <p>An atomic Redis Lua script counts requests for every instance. If Redis is down, the gateway refuses traffic instead of letting it through unchecked.</p>
+                </div>
+                <div class="feature" data-reveal data-reveal-delay="0.06">
+                  <h5>Retries that are safe</h5>
+                  <p>An idempotency key plus a hash of the body means a retried payment gets the saved answer, and a changed body is rejected.</p>
+                </div>
+                <div class="feature" data-reveal data-reveal-delay="0.12">
+                  <h5>Analytics off the request path</h5>
+                  <p>Each request becomes a Kafka event that is stored in MongoDB. Failed events are retried, then parked in a dead-letter topic.</p>
+                </div>
+                <div class="feature" data-reveal>
+                  <h5>SSRF checked twice</h5>
+                  <p>Route targets are validated when they are saved and again when they are called, so a tenant cannot point the gateway at internal hosts.</p>
+                </div>
+                <div class="feature" data-reveal data-reveal-delay="0.06">
+                  <h5>Tenants stay apart</h5>
+                  <p>A tenant admin can see and change only the routes, consumers and analytics of their own organization.</p>
+                </div>
+                <div class="feature" data-reveal data-reveal-delay="0.12">
+                  <h5>Failure is contained</h5>
+                  <p>Circuit breakers, bulkheads, retries and health checks per route. Gateways keep the last good configuration if management goes down.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project__results" data-reveal>
+              <figure>
+                <figcaption class="chart__caption">A route change reaches every gateway in about 170 ms, down from up to 60 seconds</figcaption>
+                <div class="bar-chart">
+                  <div>
+                    <div class="bar-chart__label">
+                      <span>Scheduled refresh</span>
+                      <span class="bar-chart__value">up to 60 s</span>
+                    </div>
+                    <div class="bar-chart__bar"></div>
+                  </div>
+                  <div>
+                    <div class="bar-chart__label">
+                      <span>Kafka event</span>
+                      <span class="bar-chart__value bar-chart__value--highlight">about 170 ms</span>
+                    </div>
+                    <div class="bar-chart__track">
+                      <div class="bar-chart__fill"></div>
+                    </div>
+                  </div>
+                </div>
+                <p class="fine-print">Drawn to scale. Measured in the project's own test environment.</p>
+              </figure>
+
+              <dl class="stats">
+                <div class="stats__item">
+                  <dt>unit tests, all passing</dt>
+                  <dd>254</dd>
+                </div>
+                <div class="stats__item">
+                  <dt>integration and security cases run</dt>
+                  <dd>66</dd>
+                </div>
+                <div class="stats__item">
+                  <dt>bugs found and fixed, one a critical SSRF leak</dt>
+                  <dd>11</dd>
+                </div>
+                <div class="stats__item">
+                  <dt>high-severity dependency vulnerabilities</dt>
+                  <dd>3 to 0</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="project__next" data-reveal>
+              <h4 class="subheading">Still to do</h4>
+              <ul>
+                <li>Deploy the production stack on a public server</li>
+                <li>Load and performance tests</li>
+                <li>Connect the services to the high-availability database clusters</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- ---------- Project: CodeSentinel AI ---------- -->
+          <article id="codesentinel" class="project glass lit-edge" aria-labelledby="codesentinel-title">
+            <div class="project__intro" data-reveal>
+              <div>
+                <h3 id="codesentinel-title" class="project__title">CodeSentinel AI</h3>
+                <p class="project__category">Secure AI code reviewer for GitHub</p>
+                <p class="project__description">An AI reviewer that reads pull requests with the context of the whole codebase, defends itself against prompt injection, and never writes to GitHub without a person saying yes.</p>
+                <div class="project__links">
+                  <span class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Source code coming soon</span>
+                  <span class="status-pill"><span class="status-pill__dot" aria-hidden="true"></span>Live demo coming soon</span>
+                </div>
+              </div>
+              <div>
+                <h4 class="subheading">Built with</h4>
+                <ul class="chip-list">
+                  <li class="chip">Java 21</li>
+                  <li class="chip">Spring Boot</li>
+                  <li class="chip">Spring AI</li>
+                  <li class="chip">PostgreSQL</li>
+                  <li class="chip">pgvector</li>
+                  <li class="chip">Redis</li>
+                  <li class="chip">OpenAI API</li>
+                  <li class="chip">GitHub API</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="project__problem" data-reveal>
+              <div>
+                <h4 class="block-title">The problem</h4>
+                <p>A code reviewer has to read text written by strangers. A comment inside a pull request can tell the model to approve the change, leak a token or call a tool it should not touch.</p>
+              </div>
+              <div>
+                <h4 class="block-title">The solution</h4>
+                <p>Treat the pull request as untrusted and the model as unprivileged. The agent can only read. Anything that would change GitHub becomes a proposal, waits for human approval, and then goes out through a transactional outbox with an audit log.</p>
+              </div>
+            </div>
+
+            <!-- Architecture diagram: wide version (tablet and up) and tall version (phones) -->
+            <div class="architecture" data-reveal>
+              <h4 class="block-title">Architecture</h4>
+              <p class="architecture__caption">The model never holds a path that writes to GitHub. A person sits in the middle.</p>
+
+              <svg class="diagram diagram--wide" viewBox="0 0 1060 330" role="img" aria-label="CodeSentinel AI architecture: a pull request passes injection checks before a read-only AI reviewer sees it; the reviewer searches a code index; its proposal needs human approval and leaves through a transactional outbox to GitHub">
+                <defs>
+                  <marker id="codesentinel-wide" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0.8 7 4 0 7.2Z" fill="#a9b6de" />
+                  </marker>
+                </defs>
+                <!-- Arrows -->
+                <path class="flow" d="M150 89H194" fill="none" stroke="#ff8a7a" stroke-width="1.6" marker-end="url(#codesentinel-wide)" />
+                <path class="flow" d="M380 89H424" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#codesentinel-wide)" />
+                <path class="flow" d="M600 89H644" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#codesentinel-wide)" />
+                <path class="flow" d="M810 89H854" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#codesentinel-wide)" />
+                <path class="flow" d="M955 118V234" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#codesentinel-wide)" />
+                <path class="flow" d="M150 269H194" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#codesentinel-wide)" />
+                <path class="flow" d="M380 269H424" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#codesentinel-wide)" />
+                <path class="flow" d="M515 240V124" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#codesentinel-wide)" />
+                <!-- Boxes -->
+                <g>
+                  <rect x="10" y="60" width="140" height="58" rx="12" fill="#10193a" stroke="#ff8a7a" stroke-width="1.4" />
+                  <text x="80" y="85" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Pull request</text>
+                  <text x="80" y="104" text-anchor="middle" fill="#a9b6d8" font-size="12.5">untrusted text</text>
+                </g>
+                <g>
+                  <rect x="200" y="60" width="180" height="58" rx="12" fill="#10193a" stroke="#8f7bff" stroke-width="1.4" />
+                  <text x="290" y="85" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Injection checks</text>
+                  <text x="290" y="104" text-anchor="middle" fill="#a9b6d8" font-size="12.5">detect, taint, mask</text>
+                </g>
+                <g>
+                  <rect x="430" y="60" width="170" height="58" rx="12" fill="#10193a" stroke="#48d7f2" stroke-width="1.4" />
+                  <text x="515" y="85" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">AI reviewer</text>
+                  <text x="515" y="104" text-anchor="middle" fill="#a9b6d8" font-size="12.5">read-only tools</text>
+                </g>
+                <g>
+                  <rect x="650" y="60" width="160" height="58" rx="12" fill="#10193a" stroke="#4d7dff" stroke-width="1.4" />
+                  <text x="730" y="85" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Human approval</text>
+                  <text x="730" y="104" text-anchor="middle" fill="#a9b6d8" font-size="12.5">yes or no</text>
+                </g>
+                <g>
+                  <rect x="860" y="60" width="190" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="955" y="85" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Transactional outbox</text>
+                  <text x="955" y="104" text-anchor="middle" fill="#a9b6d8" font-size="12.5">once, with audit log</text>
+                </g>
+                <g>
+                  <rect x="10" y="240" width="140" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="80" y="265" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Push webhook</text>
+                  <text x="80" y="284" text-anchor="middle" fill="#a9b6d8" font-size="12.5">changed files</text>
+                </g>
+                <g>
+                  <rect x="200" y="240" width="180" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="290" y="265" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">JavaParser</text>
+                  <text x="290" y="284" text-anchor="middle" fill="#a9b6d8" font-size="12.5">code into chunks</text>
+                </g>
+                <g>
+                  <rect x="430" y="240" width="170" height="58" rx="12" fill="#10193a" stroke="#48d7f2" stroke-width="1.4" />
+                  <text x="515" y="265" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Hybrid search</text>
+                  <text x="515" y="284" text-anchor="middle" fill="#a9b6d8" font-size="12.5">pgvector + lexical</text>
+                </g>
+                <g>
+                  <rect x="860" y="240" width="190" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="955" y="265" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">GitHub API</text>
+                  <text x="955" y="284" text-anchor="middle" fill="#a9b6d8" font-size="12.5">review posted</text>
+                </g>
+                <!-- Labels -->
+                <text x="527" y="184" text-anchor="start" fill="#b4bedb" font-size="12.5">code context</text>
+                <text x="10" y="40" text-anchor="start" fill="#b4bedb" font-size="12.5">Review</text>
+                <text x="10" y="220" text-anchor="start" fill="#b4bedb" font-size="12.5">Index</text>
+              </svg>
+
+              <svg class="diagram diagram--tall" viewBox="0 0 360 610" role="img" aria-label="CodeSentinel AI architecture: a pull request passes injection checks before a read-only AI reviewer sees it; the reviewer searches a code index; its proposal needs human approval and leaves through a transactional outbox to GitHub">
+                <defs>
+                  <marker id="codesentinel-tall" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0.8 7 4 0 7.2Z" fill="#a9b6de" />
+                  </marker>
+                </defs>
+                <!-- Arrows -->
+                <path class="flow" d="M90 68V104" fill="none" stroke="#ff8a7a" stroke-width="1.6" marker-end="url(#codesentinel-tall)" />
+                <path class="flow" d="M270 68V104" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#codesentinel-tall)" />
+                <path class="flow" d="M90 168V220" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#codesentinel-tall)" />
+                <path class="flow" d="M270 168V220" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#codesentinel-tall)" />
+                <path class="flow" d="M190 255H176" fill="none" stroke="#8f7bff" stroke-width="1.6" marker-end="url(#codesentinel-tall)" />
+                <path class="flow" d="M110 284 150 334" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#codesentinel-tall)" />
+                <path class="flow" d="M180 398V434" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#codesentinel-tall)" />
+                <path class="flow" d="M180 498V534" fill="none" stroke="#48d7f2" stroke-width="1.6" marker-end="url(#codesentinel-tall)" />
+                <!-- Boxes -->
+                <g>
+                  <rect x="10" y="10" width="160" height="58" rx="12" fill="#10193a" stroke="#ff8a7a" stroke-width="1.4" />
+                  <text x="90" y="35" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Pull request</text>
+                  <text x="90" y="54" text-anchor="middle" fill="#a9b6d8" font-size="12.5">untrusted text</text>
+                </g>
+                <g>
+                  <rect x="190" y="10" width="160" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="270" y="35" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Push webhook</text>
+                  <text x="270" y="54" text-anchor="middle" fill="#a9b6d8" font-size="12.5">changed files</text>
+                </g>
+                <g>
+                  <rect x="10" y="110" width="160" height="58" rx="12" fill="#10193a" stroke="#8f7bff" stroke-width="1.4" />
+                  <text x="90" y="135" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Injection checks</text>
+                  <text x="90" y="154" text-anchor="middle" fill="#a9b6d8" font-size="12.5">detect, taint, mask</text>
+                </g>
+                <g>
+                  <rect x="190" y="110" width="160" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="270" y="135" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">JavaParser</text>
+                  <text x="270" y="154" text-anchor="middle" fill="#a9b6d8" font-size="12.5">code into chunks</text>
+                </g>
+                <g>
+                  <rect x="10" y="226" width="160" height="58" rx="12" fill="#10193a" stroke="#48d7f2" stroke-width="1.4" />
+                  <text x="90" y="251" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">AI reviewer</text>
+                  <text x="90" y="270" text-anchor="middle" fill="#a9b6d8" font-size="12.5">read-only tools</text>
+                </g>
+                <g>
+                  <rect x="190" y="226" width="160" height="58" rx="12" fill="#10193a" stroke="#48d7f2" stroke-width="1.4" />
+                  <text x="270" y="251" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Hybrid search</text>
+                  <text x="270" y="270" text-anchor="middle" fill="#a9b6d8" font-size="12.5">pgvector + lexical</text>
+                </g>
+                <g>
+                  <rect x="80" y="340" width="200" height="58" rx="12" fill="#10193a" stroke="#4d7dff" stroke-width="1.4" />
+                  <text x="180" y="365" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Human approval</text>
+                  <text x="180" y="384" text-anchor="middle" fill="#a9b6d8" font-size="12.5">yes or no</text>
+                </g>
+                <g>
+                  <rect x="80" y="440" width="200" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="180" y="465" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">Transactional outbox</text>
+                  <text x="180" y="484" text-anchor="middle" fill="#a9b6d8" font-size="12.5">once, with audit log</text>
+                </g>
+                <g>
+                  <rect x="80" y="540" width="200" height="58" rx="12" fill="#10193a" stroke="#5d6a92" stroke-width="1.4" />
+                  <text x="180" y="565" text-anchor="middle" fill="#f2f5ff" font-size="15" font-weight="620">GitHub API</text>
+                  <text x="180" y="584" text-anchor="middle" fill="#a9b6d8" font-size="12.5">review posted</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="project__features">
+              <div data-reveal>
+                <h4 class="block-title">How it stays safe and useful</h4>
+              </div>
+              <div class="feature-grid">
+                <div class="feature" data-reveal>
+                  <h5>Search that understands code</h5>
+                  <p>JavaParser splits code into meaningful chunks. Retrieval combines pgvector similarity with plain lexical search.</p>
+                </div>
+                <div class="feature" data-reveal data-reveal-delay="0.06">
+                  <h5>An index that keeps up</h5>
+                  <p>GitHub webhooks trigger reindexing of only the files that changed.</p>
+                </div>
+                <div class="feature" data-reveal data-reveal-delay="0.12">
+                  <h5>Injection defence in layers</h5>
+                  <p>Prompt-injection detection, taint tracking for untrusted text and secret masking before anything reaches the model.</p>
+                </div>
+                <div class="feature" data-reveal>
+                  <h5>Writes go out once</h5>
+                  <p>Approved actions pass through a transactional outbox designed for exactly-once execution, and each one is logged.</p>
+                </div>
+                <div class="feature" data-reveal data-reveal-delay="0.06">
+                  <h5>Tokens locked away</h5>
+                  <p>GitHub tokens are stored in a vault encrypted with AES-256-GCM.</p>
+                </div>
+                <div class="feature" data-reveal data-reveal-delay="0.12">
+                  <h5>Cost under control</h5>
+                  <p>Semantic caching, model routing and a token budget for each user.</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="project__results" data-reveal>
+              <figure>
+                <figcaption class="chart__caption">The attack suite went from 3 attacks stopped to 29</figcaption>
+                <div class="block-chart">
+                  <div>
+                    <div class="block-chart__label">
+                      <span>Before the defences</span>
+                      <span class="block-chart__value">3 of 30</span>
+                    </div>
+                    <!-- 30 blocks, the first 3 filled (one block per attack) -->
+                    <div class="block-chart__grid block-chart__grid--before" aria-hidden="true">
+                      <span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="block-chart__label">
+                      <span>After</span>
+                      <span class="block-chart__value">29 of 30</span>
+                    </div>
+                    <!-- 30 blocks, the first 29 filled -->
+                    <div class="block-chart__grid block-chart__grid--after" aria-hidden="true">
+                      <span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span>
+                      <span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span>
+                      <span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span class="is-filled"></span><span></span>
+                    </div>
+                  </div>
+                </div>
+                <p class="fine-print">Each block is one prompt-injection attack from the project's own test suite.</p>
+              </figure>
+
+              <dl class="stats">
+                <div class="stats__item">
+                  <dt>automated tests</dt>
+                  <dd>900+</dd>
+                </div>
+                <div class="stats__item">
+                  <dt>write to GitHub needs human approval</dt>
+                  <dd>Every</dd>
+                </div>
+              </dl>
+            </div>
+
+            <div class="project__next" data-reveal>
+              <h4 class="subheading">Still to do</h4>
+              <ul>
+                <li>Publish the repository</li>
+                <li>Deploy a public demo with usage limits</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ============ Technical skills ============ -->
+      <section id="skills" class="section shell" aria-labelledby="skills-title">
+        <div class="section__header" data-reveal>
+          <h2 id="skills-title" class="section__title">Technical skills</h2>
+        </div>
+
+        <div class="skills__grid">
+          <div class="skills__item skills__item--wide" data-reveal>
+            <div class="skill-card glass glass-hover">
+              <h3 class="skill-card__title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+                  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+                  <line x1="6" x2="6.01" y1="6" y2="6" />
+                  <line x1="6" x2="6.01" y1="18" y2="18" />
+                </svg>
+                Backend
+              </h3>
+              <ul class="chip-list">
+                <li class="chip">Spring Boot</li>
+                <li class="chip">Spring Framework</li>
+                <li class="chip">Spring MVC</li>
+                <li class="chip">Spring AI</li>
+                <li class="chip">AOP</li>
+                <li class="chip">REST APIs</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills__item skills__item--medium" data-reveal data-reveal-delay="0.05">
+            <div class="skill-card glass glass-hover">
+              <h3 class="skill-card__title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="m18 16 4-4-4-4" />
+                  <path d="m6 8-4 4 4 4" />
+                  <path d="m14.5 4-5 16" />
+                </svg>
+                Languages
+              </h3>
+              <ul class="chip-list">
+                <li class="chip">Java</li>
+                <li class="chip">C++</li>
+                <li class="chip">JavaScript</li>
+                <li class="chip">SQL</li>
+                <li class="chip">Python</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills__item skills__item--medium" data-reveal data-reveal-delay="0.1">
+            <div class="skill-card glass glass-hover">
+              <h3 class="skill-card__title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                  <path d="M3 12a9 3 0 0 0 18 0" />
+                </svg>
+                Databases and messaging
+              </h3>
+              <ul class="chip-list">
+                <li class="chip">PostgreSQL</li>
+                <li class="chip">MySQL</li>
+                <li class="chip">MongoDB</li>
+                <li class="chip">Redis</li>
+                <li class="chip">pgvector</li>
+                <li class="chip">Apache Kafka</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills__item skills__item--wide" data-reveal>
+            <div class="skill-card glass glass-hover">
+              <h3 class="skill-card__title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 13h4" />
+                  <path d="M12 18h6a2 2 0 0 1 2 2v1" />
+                  <path d="M12 8h8" />
+                  <path d="M12 9a4.17 4.17 0 0 1-3 4" />
+                  <path d="M16 8V5a2 2 0 0 1 2-2" />
+                  <path d="M6 18a4 4 0 0 1-2-7.465" />
+                  <path d="M6.004 5.125a4 4 0 0 0-2.526 5.77" />
+                  <path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518" />
+                  <circle cx="16" cy="13" r=".5" fill="currentColor" />
+                  <circle cx="18" cy="3" r=".5" fill="currentColor" />
+                  <circle cx="20" cy="21" r=".5" fill="currentColor" />
+                  <circle cx="20" cy="8" r=".5" fill="currentColor" />
+                </svg>
+                AI and LLM
+              </h3>
+              <ul class="chip-list">
+                <li class="chip">LLMs</li>
+                <li class="chip">RAG</li>
+                <li class="chip">MCP</li>
+                <li class="chip">Guardrails</li>
+                <li class="chip">Prompt-injection defense</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills__item" data-reveal data-reveal-delay="0.05">
+            <div class="skill-card glass glass-hover">
+              <h3 class="skill-card__title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+                  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+                  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" />
+                </svg>
+                Full stack
+              </h3>
+              <ul class="chip-list">
+                <li class="chip">MongoDB</li>
+                <li class="chip">Express.js</li>
+                <li class="chip">React.js</li>
+                <li class="chip">Node.js</li>
+                <li class="chip">HTML</li>
+                <li class="chip">CSS</li>
+                <li class="chip">JWT</li>
+                <li class="chip">Socket.io</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills__item" data-reveal data-reveal-delay="0.1">
+            <div class="skill-card glass glass-hover">
+              <h3 class="skill-card__title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 7.7c0-.6-.4-1.2-.8-1.5l-6.3-3.9a1.72 1.72 0 0 0-1.7 0l-10.3 6c-.5.2-.9.8-.9 1.4v6.6c0 .5.4 1.2.8 1.5l6.3 3.9a1.72 1.72 0 0 0 1.7 0l10.3-6c.5-.3.9-1 .9-1.5Z" />
+                  <path d="M10 21.9V14L2.1 9.1" />
+                  <path d="m10 14 11.9-6.9" />
+                  <path d="M14 19.8v-8.1" />
+                  <path d="M18 17.5V9.4" />
+                </svg>
+                DevOps and tools
+              </h3>
+              <ul class="chip-list">
+                <li class="chip">Docker</li>
+                <li class="chip">NGINX</li>
+                <li class="chip">Grafana</li>
+                <li class="chip">Git</li>
+                <li class="chip">GitHub</li>
+                <li class="chip">Postman</li>
+                <li class="chip">Claude Code</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="skills__item skills__item--last" data-reveal>
+            <div class="skill-card glass glass-hover">
+              <h3 class="skill-card__title">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 20v2" />
+                  <path d="M12 2v2" />
+                  <path d="M17 20v2" />
+                  <path d="M17 2v2" />
+                  <path d="M2 12h2" />
+                  <path d="M2 17h2" />
+                  <path d="M2 7h2" />
+                  <path d="M20 12h2" />
+                  <path d="M20 17h2" />
+                  <path d="M20 7h2" />
+                  <path d="M7 20v2" />
+                  <path d="M7 2v2" />
+                  <rect x="4" y="4" width="16" height="16" rx="2" />
+                  <rect x="8" y="8" width="8" height="8" rx="1" />
+                </svg>
+                Computer science
+              </h3>
+              <ul class="chip-list">
+                <li class="chip">DSA</li>
+                <li class="chip">OOP</li>
+                <li class="chip">DBMS</li>
+                <li class="chip">Operating Systems</li>
+                <li class="chip">Computer Networks</li>
+                <li class="chip">TCP/IP</li>
+                <li class="chip">DNS</li>
+                <li class="chip">HTTP</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Professional experience ============ -->
+      <section id="experience" class="section shell" aria-labelledby="experience-title">
+        <div class="section__header" data-reveal>
+          <h2 id="experience-title" class="section__title">Professional experience</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item">
+            <span class="timeline__dot" aria-hidden="true"></span>
+            <p class="timeline__period">June 2026 – August 2026</p>
+            <div class="timeline__card glass" data-reveal>
+              <h3 class="timeline__role">Machine Learning Intern</h3>
+              <p class="timeline__company">Uptriks Services Pvt. Ltd.</p>
+              <p class="timeline__summary">Credit card fraud detection</p>
+              <ul class="timeline__points">
+                <li>Built a fraud detection model using Python, Scikit-learn and XGBoost.</li>
+                <li>Handled heavy class imbalance with SMOTE.</li>
+                <li>Did the data cleaning, model training and evaluation.</li>
+              </ul>
+              <ul class="chip-list">
+                <li class="chip">Python</li>
+                <li class="chip">Scikit-learn</li>
+                <li class="chip">XGBoost</li>
+                <li class="chip">SMOTE</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- ============ Education ============ -->
+      <section id="education" class="section shell" aria-labelledby="education-title">
+        <div class="section__header" data-reveal>
+          <h2 id="education-title" class="section__title">Education</h2>
+        </div>
+
+        <div class="education-card glass" data-reveal>
+          <svg class="education-card__icon" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+            <path d="M22 10v6" />
+            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+          </svg>
+          <div class="education-card__body">
+            <h3 class="education-card__school">Jaypee Institute of Information Technology (JIIT)</h3>
+            <p class="education-card__degree">B.Tech, Electronics &amp; Communication Engineering</p>
+          </div>
+          <div class="education-card__meta">
+            <p class="education-card__period">2023 – 2027</p>
+            <p>Noida, India</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Leadership and achievements ============ -->
+      <section id="achievements" class="section shell" aria-labelledby="achievements-title">
+        <div class="section__header" data-reveal>
+          <h2 id="achievements-title" class="section__title">Leadership and achievements</h2>
+        </div>
+
+        <div class="achievements__grid">
+          <div data-reveal>
+            <div class="achievement glass glass-hover">
+              <svg class="achievement__icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                <circle cx="9" cy="7" r="4" />
+              </svg>
+              <div>
+                <h3 class="card-title">Peer mentor and team lead</h3>
+                <p class="achievement__text">Helping juniors at JIIT Noida with programming and leading student project teams.</p>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal data-reveal-delay="0.06">
+            <div class="achievement glass glass-hover">
+              <svg class="achievement__icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2" />
+                <path d="M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2" />
+                <path d="M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3" />
+                <path d="M4 22h16" />
+                <path d="M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1z" />
+                <path d="M6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3" />
+              </svg>
+              <div>
+                <h3 class="card-title">HyperDart Full Stack Hackathon</h3>
+                <p class="achievement__text">Built LeaveLens with a team: type how many leave days you have, and it finds the longest break around public holidays.</p>
+                <a class="text-link" href="https://github.com/syedayan990/HyperDart-Full-Stack-Hackathon" target="_blank" rel="noreferrer">
+                  View LeaveLens
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 7h10v10" />
+                    <path d="M7 17 17 7" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal>
+            <div class="achievement glass glass-hover">
+              <svg class="achievement__icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M15.39 4.39a1 1 0 0 0 1.68-.474 2.5 2.5 0 1 1 3.014 3.015 1 1 0 0 0-.474 1.68l1.683 1.682a2.414 2.414 0 0 1 0 3.414L19.61 15.39a1 1 0 0 1-1.68-.474 2.5 2.5 0 1 0-3.014 3.015 1 1 0 0 1 .474 1.68l-1.683 1.682a2.414 2.414 0 0 1-3.414 0L8.61 19.61a1 1 0 0 0-1.68.474 2.5 2.5 0 1 1-3.014-3.015 1 1 0 0 0 .474-1.68l-1.683-1.682a2.414 2.414 0 0 1 0-3.414L4.39 8.61a1 1 0 0 1 1.68.474 2.5 2.5 0 1 0 3.014-3.015 1 1 0 0 1-.474-1.68l1.683-1.682a2.414 2.414 0 0 1 3.414 0z" />
+              </svg>
+              <div>
+                <h3 class="card-title">95 LeetCode solutions, published</h3>
+                <p class="achievement__text">Regular DSA practice, from arrays and trees to backtracking, with every solution kept on GitHub.</p>
+                <a class="text-link" href="https://github.com/syedayan990/Data-Structure-Algorithms" target="_blank" rel="noreferrer">
+                  View solutions
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 7h10v10" />
+                    <path d="M7 17 17 7" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div data-reveal data-reveal-delay="0.06">
+            <div class="achievement glass glass-hover">
+              <svg class="achievement__icon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="18" cy="18" r="3" />
+                <circle cx="6" cy="6" r="3" />
+                <path d="M13 6h3a2 2 0 0 1 2 2v7" />
+                <line x1="6" x2="6" y1="9" y2="21" />
+              </svg>
+              <div>
+                <h3 class="card-title">Open source</h3>
+                <p class="achievement__text">Getting involved in open-source projects across the Java, Spring Boot and React ecosystems.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ Contact ============ -->
+      <section id="contact" class="section shell" aria-labelledby="contact-title">
+        <div class="contact-card" data-reveal>
+          <h2 id="contact-title" class="contact-card__title">Let's talk about your backend</h2>
+          <p class="contact-card__text">I am open to backend, AI engineering and Forward Deployed Engineering roles. Email is the quickest way to reach me.</p>
+
+          <div class="contact-card__primary">
+            <a class="btn btn-solid contact-card__email" href="mailto:ayanhusain903@gmail.com">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+              </svg>
+              ayanhusain903@gmail.com
+            </a>
+            <button type="button" class="btn btn-glass copy-email" data-email="ayanhusain903@gmail.com">
+              <!-- Copy icon -->
+              <svg class="copy-email__icon-copy" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+                <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" />
+              </svg>
+              <!-- Check icon, shown after copying -->
+              <svg class="copy-email__icon-done" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+              <span class="copy-email__label" aria-live="polite">Copy email</span>
+            </button>
+          </div>
+
+          <div class="contact-card__secondary">
+            <a class="btn btn-glass" href="tel:+918979577713">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+              </svg>
+              +91-8979577713
+            </a>
+            <a class="btn btn-glass" href="https://www.linkedin.com/in/syed-ayan-husain-00a2443a4/" target="_blank" rel="noreferrer">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="1.5" y="1.5" width="21" height="21" rx="3" fill="currentColor" />
+                <g fill="#0a1128">
+                  <circle cx="7" cy="7.2" r="1.7" />
+                  <rect x="5.6" y="10" width="2.8" height="8.6" />
+                  <path d="M10.4 10h2.7v1.2c.5-.8 1.5-1.4 2.7-1.4 2.3 0 3.1 1.5 3.1 3.8v5h-2.8v-4.5c0-1.2-.3-2-1.3-2-1.1 0-1.6.8-1.6 2v4.5h-2.8V10Z" />
+                </g>
+              </svg>
+              LinkedIn
+            </a>
+            <a class="btn btn-glass" href="https://github.com/syedayan990" target="_blank" rel="noreferrer">
+              <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
+              </svg>
+              GitHub
+            </a>
+            <a class="btn btn-glass" href="./resume/Syed-Ayan-Husain-Resume.pdf" download="Syed-Ayan-Husain-Resume.pdf">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 15V3" />
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                <path d="m7 10 5 5 5-5" />
+              </svg>
+              Download Resume
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ Footer ============ -->
+    <footer class="site-footer shell">
+      <p><span class="site-footer__name">Syed Ayan Husain</span>, Noida, India</p>
+      <ul class="site-footer__links">
+        <li><a class="btn btn-quiet btn--compact" href="https://github.com/syedayan990" target="_blank" rel="noreferrer">GitHub</a></li>
+        <li><a class="btn btn-quiet btn--compact" href="https://www.linkedin.com/in/syed-ayan-husain-00a2443a4/" target="_blank" rel="noreferrer">LinkedIn</a></li>
+        <li><a class="btn btn-quiet btn--compact" href="https://leetcode.com/u/Syed_Ayan_90/" target="_blank" rel="noreferrer">LeetCode</a></li>
+        <li><a class="btn btn-quiet btn--compact" href="#home">Back to top</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>
