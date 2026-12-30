@@ -13,7 +13,7 @@
 ---
 
 ## 👨‍💻 About Me
-I am a final-year B.Tech (ECE) student at JIIT Noida. I like building backend systems that stay reliable and secure, and AI agents that solve practical problems.
+B.Tech (ECE) student at JIIT Noida. I like building backend systems that stay reliable and secure, and AI agents that solve practical problems.
 
 ## 🎯 My Role and Focus
 | Area | What I work on |
