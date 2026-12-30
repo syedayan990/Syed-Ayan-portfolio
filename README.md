@@ -1,12 +1,8 @@
 <div align="center">
 
-<img src="images/syed-ayan-husain-480.webp" alt="Syed Ayan Husain" width="180" />
-
 # Syed Ayan Husain
 
 **Java Backend · Distributed Systems · Forward Deployed Engineering with AI Agents**
-
-Final-year B.Tech (ECE), JIIT Noida
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/syed-ayan-husain-00a2443a4/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Syed_Ayan_90/)
@@ -16,56 +12,59 @@ Final-year B.Tech (ECE), JIIT Noida
 
 ---
 
-## 🚀 Featured Projects
+## 👨‍💻 About Me
+I am a final-year B.Tech (ECE) student at JIIT Noida. I like building backend systems that stay reliable and secure, and AI agents that solve practical problems.
+
+## 🎯 My Role and Focus
+| Area | What I work on |
+|---|---|
+| **Java Backend** | Building services and APIs with Java and Spring Boot |
+| **Distributed Systems** | API gateways, route synchronisation and reliability |
+| **Forward Deployed Engineering** | Turning real problems into working solutions with AI agents |
+| **Security** | Testing for vulnerabilities and prompt injection |
+
+## 💡 Why I Built This Portfolio
+A resume can only list claims. This website gives recruiters and engineers one place to see my projects, how I tested them and what results I got.
+
+## 🚀 My Work
 
 ### 🛡️ [FluxGateShield](https://github.com/syedayan990/FluxGateShield)
 An API gateway built with Java and Spring Boot.
 
-| Metric | Result |
-|---|---|
-| Route sync time | **170 ms** |
-| Tests | **254** |
-| Integration and security cases | **66** |
-| Bugs found and fixed | **11** |
-| High-severity vulnerabilities | **3 → 0** |
+- Route sync in **170 ms**
+- **254** tests, including **66** integration and security cases
+- Found and fixed **11** bugs
+- Reduced high-severity vulnerabilities from **3 to 0**
 
 ### 🤖 CodeSentinel AI
 An AI agent project with a focus on security.
 
-| Metric | Result |
-|---|---|
-| Prompt-injection tests passed | **29 / 30** |
-| Tests | **900+** |
+- Passed **29 of 30** prompt-injection tests
+- Backed by **900+** tests
+- Source code coming soon
 
-> Source code coming soon.
+## 🌱 Beyond Projects
+- Contributing to projects built with Java, Spring Boot and React
+- Solving DSA problems
+- Learning more about AI agents
+- Familiar with the MERN stack
 
-## ✨ Portfolio Highlights
-- Interactive gateway simulator with 6 scenarios
-- Responsive layout for mobile and desktop
-- Plain HTML, CSS and JavaScript, with no build step
+## ✨ What You Will Find on the Website
+- Project details with measured results
+- An interactive gateway simulator with 6 scenarios
+- My resume and contact details
+- A layout that works on mobile and desktop
 
-## 📁 Project Structure
-```
-├── index.html      # Page content
-├── css/            # Styles
-├── js/             # Data and interactions
-├── images/         # Photos
-├── fonts/          # Web fonts
-├── favicon/        # Icons
-└── resume/         # Resume PDF
-```
+## 🛠️ Built With
+HTML, CSS and JavaScript, with no build step.
 
-## 🛠️ Run Locally
+## ▶️ Run Locally
 ```bash
 git clone https://github.com/syedayan990/Syed-Ayan-portfolio.git
 cd Syed-Ayan-portfolio
 npx serve .
 ```
 
----
-
-<div align="center">
-
-⭐ If you like this portfolio, consider giving it a star.
-
-</div>
+## 📬 Let's Connect
+I am open to Java backend and Forward Deployed Engineer opportunities.
+Reach me at **ayanhusain903@gmail.com**.
